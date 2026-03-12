@@ -10,7 +10,7 @@
   },
   "include": [
     "src/**/*.ts"
-  ],
+, "src/app/components/todo-list/todo-form.component"  ],
   "exclude": [
     "src/**/*.spec.ts"
   ]
